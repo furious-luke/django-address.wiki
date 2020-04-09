@@ -5,6 +5,9 @@ Geocode responses example that returns neighborhood only instead of city:
 `street_address = '18131 SLADE SCHOOL ROAD SANDY SPRING MD'`
 `gmaps.geocode(address=street_address, region='US')`
 
+
+
+```
 [{
 	"address_components": [{
 		"long_name": "18131",
@@ -64,3 +67,4 @@ Geocode responses example that returns neighborhood only instead of city:
 	},
 	"types": ["street_address"]
 }]
+```
