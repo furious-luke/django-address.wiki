@@ -7,4 +7,8 @@
  - Consider allowing storage of neighborhood, which Mapbox can return
 
 ### Does not support county or 'administrative_area_level_1'
- - Consider allowing storage of administrative areas
+ - Consider allowing storage of administrative area_level_x
+
+### Does not support postal code suffix
+ - Consider field for storage in Locality
+
