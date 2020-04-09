@@ -1,0 +1,2 @@
+ - Explain basic structure of an address
+ - Show examples of addresses from various countries and how the components should be broken into fields offered by django-address's models.
