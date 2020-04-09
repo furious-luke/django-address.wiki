@@ -1,5 +1,6 @@
 ## `django-address` Address Model
 
+# Model structure and fields
 ### Supports only single length version of route.
  - Consider allowing storage of short and long form of this as per geocoding response from google maps
 
@@ -13,3 +14,7 @@
  - A US phenomenon only? References ([1](https://www.zip-codes.com/learn-about/what-is-a-zip-4-code.asp), [2](https://www.quora.com/How-is-the-suffix-in-a-Zip-Code-determined/answer/James-Shiflet))
  - Consider field for storage in Locality
 
+# Methods and Functions
+
+### Does not offer raw constructor
+ - If you set fields on Address and want to generate a new raw from them this assembles it
