@@ -1,6 +1,6 @@
 Welcome to the django-address wiki!
 
-[Address Model Notes](https://github.com/furious-luke/django-address/wiki/Address-Model-Notes)
+[Address Model Notes](https://github.com/furious-luke/django-address/wiki/django-address-Model-Notes)
 
 [Geocoding Service Provider Notes](https://github.com/furious-luke/django-address/wiki/Geocoding-Service-Provider-Notes)
 
