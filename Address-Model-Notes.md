@@ -10,9 +10,14 @@
 ### Does not support county or 'administrative_area_level_1'
  - Consider allowing storage of administrative area_level_x
 
+## Postal Code Notes
 ### Does not support postal code suffix aka +4
  - A US phenomenon only? References ([1](https://www.zip-codes.com/learn-about/what-is-a-zip-4-code.asp), [2](https://www.quora.com/How-is-the-suffix-in-a-Zip-Code-determined/answer/James-Shiflet))
  - Consider field for storage in Locality
+
+### Postal Code Tied to Locality
+As noted by @explody [here](https://github.com/furious-luke/django-address/issues/63#issuecomment-433551819), it may make sense for postal code or a model PostalCode with its own components to be fk'd from Address.
+
 
 # Methods and Functions
 
