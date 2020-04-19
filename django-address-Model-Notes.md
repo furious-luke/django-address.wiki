@@ -18,6 +18,10 @@
 #### Postal Code Tied to Locality
 As noted by @explody [here](https://github.com/furious-luke/django-address/issues/63#issuecomment-433551819), it may make sense for postal code or a model PostalCode with its own components to be fk'd from Address. For example, google maps treats postal_code as [a component of address](https://developers.google.com/maps/documentation/geocoding/intro#Types).
 
+### Need to handle use of geocoder set in different languages
+#67 explains that doing so may cause the same country to be represented by multiple objects.
+
+
 ## Methods and Functions
 
 ### Does not offer raw constructor
