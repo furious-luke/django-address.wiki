@@ -31,3 +31,7 @@ As noted by @explody [here](https://github.com/furious-luke/django-address/issue
 ## Model and Structure Notes
 ### Uses ForeignKey to Address
  - Perhaps a onetoone field is more appropriate? Originally [pointed out in #49](https://github.com/furious-luke/django-address/issues/49).
+
+# Scaling problems
+Possibly blamed for problems migrating scaled django site
+[Listen at 35:24](https://podcasts.apple.com/us/podcast/django-chat/id1451536459?i=1000466767452)
