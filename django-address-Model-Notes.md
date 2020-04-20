@@ -30,7 +30,7 @@ As noted by @explody [here](https://github.com/furious-luke/django-address/issue
 # AddressField Model
 ## Model and Structure Notes
 ### Uses ForeignKey to Address
- - Perhaps a onetoone field is more appropriate? Originally [pointed out in #49](https://github.com/furious-luke/django-address/issues/49).
+ - This does not appear to be the correct way to declare a custom model field.  Originally [pointed out in #49](https://github.com/furious-luke/django-address/issues/49).
 
 # Scaling problems
 Possibly blamed for problems migrating scaled django site
