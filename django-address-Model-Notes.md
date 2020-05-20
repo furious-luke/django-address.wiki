@@ -18,6 +18,11 @@
 #### Postal Code Tied to Locality
 As noted by @explody [here](https://github.com/furious-luke/django-address/issues/63#issuecomment-433551819), it may make sense for postal code or a model PostalCode with its own components to be fk'd from Address. For example, google maps treats postal_code as [a component of address](https://developers.google.com/maps/documentation/geocoding/intro#Types).
 
+### Raw field intention not clear / Model lacks search query that rendered current structrure.
+If you've already geocoded an address string into an Address object, you may want to avoid performing the same geocoding operation again on the same query string.
+
+The raw field can be used as a comparison for this purpose, but it isn't clear that this is the intent.  Ensure it is, and if so document the use case. Or offer `derived_search_query` or similar that inbound geocoding requests can be compared to prior to processing / overwriting an Address and its related models unnecessarily.
+
 ### Need to handle use of geocoder set in different languages
 #67 explains that doing so may cause the same country to be represented by multiple objects.
 
