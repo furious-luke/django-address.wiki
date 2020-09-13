@@ -14,3 +14,4 @@ Welcome to the django-address wiki!
 
 [How to release django-address](https://github.com/furious-luke/django-address/wiki/Release-Steps-for-django-address)
 
+[Requested Contribution Process for Maintainers](https://github.com/furious-luke/django-address/wiki/Requested-Contribution-Process-for-Maintainers)
